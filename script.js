@@ -28,8 +28,6 @@ const CONFIG = {
   // src = file in the photos/ folder, caption = the cute/funny line under it.
   photos: [
     { src: "photos/photo-1.jpeg", caption: "Full Messi cosplay. Yes, I practised this pose." },
-    { src: "photos/photo-2.jpeg", caption: "Caught wearing an owl, in a room full of plushies. No notes." },
-    { src: "photos/photo-3.jpeg", caption: "The 'I know I messed up' face, in HD." },
     { src: "photos/photo-4.jpeg", caption: "Pretending to know things about drinks. I don't." },
     { src: "photos/photo-5.jpeg", caption: "Public transport does things to a man." },
     { src: "photos/photo-6.jpeg", caption: "Blurry, pouting, slightly unhinged. Peak me, honestly." },
